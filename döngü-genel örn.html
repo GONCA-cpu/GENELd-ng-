@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //n defa merhaba yazdır
+        //değişken tanımladım
+        var s1 , n;
+
+        //n değerini al
+        n=Number(prompt("n:"));
+
+        //do-while döngü
+        do
+        {
+            documnet.write("do-while döngüsü <br>");
+           document.write("s=" +s+"<br>");
+           s++;
+        }
+        while(s<=n);
+
+
+        // for döngüsüyle
+        for(s=1; s<=n; s++)
+        {
+            document.write("for döngüsü");
+            document.write("s=" +s+"<br>");
+        }
+
+        //while döngüsü ile
+        s=1;
+        while(s<=n)
+        {
+           document.write("while döngüsü <br>");
+           document.write("s=" +s+ "<br>");
+           s++; //sayacı buradaki gibi arttırmazsak eğer sayaç sonsuz döngüye girer.
+
+        }
+
+         
+    </script>
+</body>
+</html>
